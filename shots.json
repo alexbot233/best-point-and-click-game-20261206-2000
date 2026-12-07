@@ -1,0 +1,6 @@
+[
+  { "name": "1-scene.jpg", "query": "?shot=scene" },
+  { "name": "2-hotspots.jpg", "query": "?shot=hotspots" },
+  { "name": "3-dialogue.jpg", "query": "?shot=dialogue" },
+  { "name": "4-inventory.jpg", "query": "?shot=inventory" }
+]
